@@ -1,0 +1,55 @@
+{
+  "name": "chisiya-faah-error",
+  "displayName": "Chisiya Faah Error",
+  "description": "Plays a sound (faah!) when your terminal command fails or outputs an error. Never miss an error again!",
+  "version": "1.0.0",
+  "publisher": "Chisiya",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.93.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "terminal",
+    "error",
+    "sound",
+    "audio",
+    "notification",
+    "faah",
+    "alert"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "terminal-error-sound.toggle",
+        "title": "Terminal Error Sound: Toggle On/Off"
+      },
+      {
+        "command": "terminal-error-sound.testSound",
+        "title": "Terminal Error Sound: Test Sound"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "@types/vscode": "^1.93.0",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "license": "MIT"
+}

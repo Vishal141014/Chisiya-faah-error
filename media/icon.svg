@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF4444"/>
+      <stop offset="100%" style="stop-color:#CC0000"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="url(#bg)"/>
+  <!-- Speaker icon -->
+  <path d="M30 48 L48 48 L68 30 L68 98 L48 80 L30 80 Z" fill="white"/>
+  <!-- Sound waves -->
+  <path d="M78 44 Q92 64 78 84" stroke="white" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M88 34 Q108 64 88 94" stroke="white" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Exclamation mark -->
+  <circle cx="100" cy="22" r="14" fill="#FFD700"/>
+  <text x="100" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#CC0000">!</text>
+</svg>
