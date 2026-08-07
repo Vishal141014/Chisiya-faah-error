@@ -52,6 +52,10 @@ The extension detects errors from:
 
 The extension ships with a built-in "faah" sound. The sound file is located at `media/faah.mp3` inside the extension folder.
 
+## Owner
+- **GitHub:** [Vishal141014](https://github.com/Vishal141014)
+- **LinkedIn:** [Vishal Chaurasia](https://www.linkedin.com/in/vishal-chaurasia14/)
+
 ## License
 
 MIT
