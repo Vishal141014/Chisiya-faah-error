@@ -2,7 +2,7 @@
   "name": "chisiya-faah-error",
   "displayName": "Chisiya Faah Error",
   "description": "Plays a sound (faah!) when your terminal command fails or outputs an error. Never miss an error again!",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "Chisiya",
   "icon": "media/icon.png",
   "engines": {
